@@ -24,7 +24,7 @@ corresponding samples exist in the training set.
 
 a distinct dataset that employs different inspection standards from **Sewer-ML**. Specifically, the standards followed by **WZ-Pipe** feature more detailed and well-defined defect categories. It comprises approximately **60,000 samples** across **17 categories**, with the partition of unseen classes remaining consistent with that of Sewer-ML to ensure experimental comparability.
 
-Download this dataset by submitting a form in the following links:
+Download this dataset by submitting a form in the following link:
 
 https://forms.gle/AJVLWeQDv1uGVnG87
 
